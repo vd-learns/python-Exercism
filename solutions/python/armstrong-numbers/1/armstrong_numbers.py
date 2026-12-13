@@ -8,4 +8,12 @@ def is_armstrong_number(number):
         return True
     else:
         return False
+
+
+""" Simplified Solution below """
+def is_armstrong_number(number):
+    digits = str(number)
+    power = len(digits)
+
+    return sum(int(digit) ** power for digit in digits) == number
         
