@@ -14,3 +14,14 @@ def convert(number):
         return str(number)
     else:
         return result
+
+
+""" alternate solution"""
+def convert(number):
+    result = ""
+
+    for factor, sound in [(3, "Pling"), (5, "Plang"), (7, "Plong")]:
+        if number % factor == 0:
+            result += sound
+
+    return result if result else str(number)
